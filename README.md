@@ -10,7 +10,7 @@ A Flask web app that computes partial and multiple correlation for three variabl
 - Custom column labels, so you choose which variables to compare
 - Data table, plus a rank and squared-difference table for rank correlation
 - Each coefficient shown to 2 decimal places (simple coefficients and final results are interpreted)
-- Statistics written from scratch, with no NumPy or SciPy (only `math` for square roots)
+- Statistics written from scratch, as required by the course: no NumPy or SciPy (only `math` for square roots)
 
 ## Run it
 
