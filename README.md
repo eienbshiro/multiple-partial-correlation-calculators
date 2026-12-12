@@ -1,6 +1,8 @@
 # Partial and Multiple Correlation Calculator
 
-A Flask web app that computes partial and multiple correlation for three variables, using either Pearson or rank correlation. Made as our final project for MATH6 (Advanced Statistics), A.Y. 2025-2026.
+A web app built with Flask that computes partial and multiple correlation for three variables, using either Pearson or rank correlation.
+
+Final project of **Donn Ronniel G. Salapong** and **Mikko Erron C. Briones** for **MATH6 (Advanced Statistics)**, made during A.Y. 2025–2026, their third year in the Bachelor of Science in Computer Science program (ACS3) at San Beda University.
 
 ![Calculator showing a Pearson partial correlation result](screenshots/result.png)
 
@@ -12,16 +14,18 @@ A Flask web app that computes partial and multiple correlation for three variabl
 - Each coefficient shown to 2 decimal places (simple coefficients and final results are interpreted)
 - Statistics written from scratch, as required by the course: no NumPy or SciPy (only `math` for square roots)
 
-## Run it
+## Requirements
 
-Requires Python 3.
+Python 3 and the packages listed in `requirements.txt`.
+
+## Run
 
 ```bash
 pip install -r requirements.txt
 python app.py
 ```
 
-Then open http://127.0.0.1:5000. The layout is designed for a 1920px-wide screen.
+Then open http://127.0.0.1:5000.
 
 ## How to use
 
@@ -41,7 +45,8 @@ Then open http://127.0.0.1:5000. The layout is designed for a 1920px-wide screen
 
 Pearson partial correlation gives **r12.3 = 0.84**, which matches our Excel computation.
 
-## Authors
+## Limitations
 
-- Donn Ronniel G. Salapong
-- Mikko Erron C. Briones
+- Works with exactly three variables.
+- The layout is designed for a 1920px-wide screen.
+- Values are typed in by hand, with no file upload.
