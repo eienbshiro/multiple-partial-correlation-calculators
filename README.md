@@ -1,4 +1,6 @@
-# Partial and Multiple Correlation Calculator
+<p align="center"><img src="banner.svg" alt="Multiple and Partial Correlation Calculator" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3-257c3c?style=flat-square&logo=python&logoColor=ffffff&labelColor=2a2a2a" alt="Python 3"> <img src="https://img.shields.io/badge/Flask-3.0+-257c3c?style=flat-square&logo=flask&logoColor=ffffff&labelColor=2a2a2a" alt="Flask 3.0+"> <img src="https://img.shields.io/badge/Statistics-from_scratch-257c3c?style=flat-square&logoColor=ffffff&labelColor=2a2a2a" alt="Statistics from scratch"> <img src="https://img.shields.io/badge/Course-MATH6-257c3c?style=flat-square&logoColor=ffffff&labelColor=2a2a2a" alt="Course MATH6"></p>
 
 A web app built with Flask that computes partial and multiple correlation for three variables, using either Pearson or rank correlation.
 
@@ -44,6 +46,8 @@ Then open http://127.0.0.1:5000.
 | Third column (X) | `2.9 3.5 2.5 3.1 3.3 4 3.7 2.9 3 3.1 2.7 2.8 2.5 3.1 4.2` |
 
 Pearson partial correlation gives **r12.3 = 0.84**, which matches our Excel computation.
+
+<img src="result.svg" alt="Sample result: r12 = 0.83, r13 = 0.30, r23 = 0.57, partial correlation r12.3 = 0.84, interpretation High Positive" width="100%">
 
 ## Limitations
 
